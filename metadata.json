@@ -1,0 +1,6 @@
+{
+  "name": "XenoDerby",
+  "description": "Liga orbital de corrida de criaturas inspirada em Quibble Race, com 6 espécies, evolução ramificada, apostas estratégicas, Modo Sponsor corporativo, sabotagem e ordens táticas ao vivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
